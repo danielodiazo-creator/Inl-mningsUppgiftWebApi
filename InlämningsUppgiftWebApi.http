@@ -1,0 +1,6 @@
+@InlämningsUppgiftWebApi_HostAddress = http://localhost:5088
+
+GET {{InlämningsUppgiftWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
